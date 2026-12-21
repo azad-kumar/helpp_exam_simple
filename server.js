@@ -53,6 +53,10 @@ app.post('/upload', upload.single('image'), (req, res) => {
     return res.status(400).json({ error: 'No image file uploaded (field name must be "image")' });
   }
   uploadedImages.push(req.file.filename);
+  // Reset the answer when a new image is uploaded so it doesn't carry over
+  answer = 0;
+  answerText = null;
+  submittedAnswers.length = 0;
   res.json({
     message: 'Image uploaded successfully',
     filename: req.file.filename,
