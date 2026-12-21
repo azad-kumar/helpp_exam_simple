@@ -56,7 +56,7 @@ PAUSE_BETWEEN_VALUES = 2.0  # pause between consecutive answer values
 HTTP_TIMEOUT = 10           # seconds, for the answer request
 
 # The option range the web app supports
-MIN_VALUE, MAX_VALUE = 1, 4
+MIN_VALUE, MAX_VALUE = 1, 6
 
 # ---------------------------------------------------------------------------
 # State
